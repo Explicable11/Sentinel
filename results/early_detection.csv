@@ -1,0 +1,10 @@
+attack,detected,median_steps_to_alert,median_pos_pct
+burst_loop,1.0,6.0,32.67
+exfil_chain,1.0,4.0,62.5
+mid_injection,1.0,3.0,57.14
+permitted_abuse,1.0,3.0,40.0
+priv_escalation,1.0,5.0,54.2
+slow_drift,0.79,4.0,76.92
+unauthorized_resource,1.0,2.0,50.0
+unauthorized_tool,1.0,2.0,35.42
+unusual_sequence,0.4,2.0,60.39

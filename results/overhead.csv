@@ -1,0 +1,6 @@
+,value
+"latency per trace (single, incl. all prefixes)",31.0 ms
+latency per agent step,5.37 ms
+batch throughput,"1,152 traces/s"
+model size on disk,27.2 MB
+hardware,"CPU only, no GPU"
